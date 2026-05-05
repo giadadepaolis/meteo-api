@@ -21,7 +21,7 @@ Il funzionamento dell'applicazione si basa su un ciclo continuo di raccolta dei 
 Il sistema utilizza un **Job Schedulato**:
 *   **Trigger**: Il Job si attiva automaticamente ogni **60 secondi**.
 *   **Integrazione**: Interroga le API di *Open-Meteo* per recuperare le condizioni atmosferiche attuali di un set di città italiane (Palermo, Milano, Roma, Torino, Napoli).
-*   **Salvataggio**: Ogni singola lettura viene mappata in un'entità JPA e persistita nel database relazionale H2, creando uno storico delle misurazioni.
+*   **Salvataggio**: Ogni singola lettura viene mappata in un'entità JPA e persistita nel database relazionale H2; JDBC URL: `jdbc:h2:mem:weatherdb`
 
 ### Elaborazione delle Medie
 Quando un client effettua una richiesta REST, il sistema esegue un'elaborazione dinamica:
